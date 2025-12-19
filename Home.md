@@ -16,12 +16,19 @@ public class working : MonoBehaviour   -> 상속 진행
     }
     void Update() -> 프레임 단위로 호출된다.
     {
-        float x = Input.GetAxisRaw("Horizontal");
-        x값에 좌우값을 대입시키기 위한 상황이다 Input.GetAxisRaw 메서드를 호출해서
-        매개변수(키값)와 일치하는 aix를 찾아 값을 읽어서 반환한다
-        float y = Input.GetAxisRaw("Vertical");
-        상하값
-        moveInput = new Vector2(x, y).normalized;
+        
+float x = Input.GetAxisRaw("Horizontal");
+        
+x값에 좌우값을 대입시키기 위한 상황이다 Input.GetAxisRaw 메서드를 호출해서
+       
+ 매개변수(키값)와 일치하는 aix를 찾아 값을 읽어서 반환한다
+       
+ float y = Input.GetAxisRaw("Vertical");
+      
+상하값
+        
+moveInput = new Vector2(x, y).normalized;
+
 구조체를 생성하여 Vector2의 값을 대입하는 중이며 해당 값의 방향은 유지하고 벡터의 길이를 1로 고정하는 normalized 속성을 사용했다.
     }
     void FixedUpdate() -> 시간단위로 호출된다.
