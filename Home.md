@@ -42,9 +42,12 @@ moveInput = new Vector2(x, y).normalized;
 
 구조체를 생성하여 Vector2의 값을 대입하는 중이며 해당 값의 방향은 유지하고 벡터의 길이를 1로 고정하는 normalized 속성을 사용했다.
     }
-    void FixedUpdate() -> 시간단위로 호출된다.
+    
+void FixedUpdate() -> 시간단위로 호출된다.
     {
-       rb.velocity = moveInput * speed;
-        해당 속성 velocity에 방향 및 속성을 대입하면 이동을 발생시킨다.
+      
+ rb.velocity = moveInput * speed;
+        
+해당 속성 velocity에 방향 및 속성을 대입하면 이동을 발생시킨다.
     }
 }
